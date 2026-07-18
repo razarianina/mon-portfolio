@@ -48,7 +48,7 @@ const VALUES = [
 
 const SKILLS = [
     { icon: Code2, label: "Frontend", items: ["React.js", "Next.js", "Flutter", "Tailwind CSS"] },
-    { icon: Server, label: "Backend", items: ["Spring Boot", "NestJS", "Node.js", "Java"] },
+    { icon: Server, label: "Backend", items: ["Spring Boot", "NestJS", "Node.js", "Java", "Laravel"] },
     { icon: Database, label: "Data", items: ["PostgreSQL", "MySQL"] },
     // { icon: Network, label: "Systèmes & Réseaux", items: ["Sockets TCP/UDP", "C++", "Arduino", "Multithreading"] },
 ];
@@ -311,7 +311,7 @@ function Hero() {
                     ))}
                 </h1>
                 <p className="fade-in" style={{ animationDelay: "1.1s", color: "#B4AECD", fontSize: "1.05rem", maxWidth: 560, lineHeight: 1.7 }}>
-                    Développeur web & mobile — étudiant en L3 informatique. Je transforme des
+                    Développeuse web & mobile — étudiant en L3 informatique. Je transforme des
                     cahiers des charges serrés en produits complets, du backend jusqu'à l'écran.
                 </p>
                 <div className="fade-in hero-cta" style={{ animationDelay: "1.3s" }}>
@@ -545,7 +545,7 @@ function Contact() {
             <Reveal>
                 <span className="eyebrow">Contact</span>
                 <h2 className="h2" style={{ maxWidth: 600 }}>
-                    Un projet en tête ? Je suis prêt à embarquer.
+                    Un projet en tête ? Je suis prête à embarquer.
                 </h2>
             </Reveal>
             <Reveal delay={0.1}>
