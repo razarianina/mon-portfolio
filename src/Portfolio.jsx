@@ -28,6 +28,13 @@ import nat7 from "./image/nat7.png";
 import nat8 from "./image/nat8.png";
 import nat9 from "./image/nat9.png";
 import nat10 from "./image/nat10.png";
+import emit1 from "./image/emit1.png";
+import emit2 from "./image/emit2.png";
+import emit3 from "./image/emit3.png";
+import emit4 from "./image/emit4.png";
+import emit5 from "./image/emit5.png";
+import emit6 from "./image/emit6.png";
+import emit7 from "./image/emit7.png";
 
 /* -------------------------------------------------------------------- */
 /*  DONNÉES — remplace les liens / mail / images par les tiens           */
@@ -48,7 +55,7 @@ const VALUES = [
 
 const SKILLS = [
     { icon: Code2, label: "Frontend", items: ["React.js", "Next.js", "Flutter", "Tailwind CSS"] },
-    { icon: Server, label: "Backend", items: ["Spring Boot", "NestJS", "Node.js", "Java", "Laravel"] },
+    { icon: Server, label: "Backend", items: ["Spring Boot", "NestJS", "Node.js", "Laravel"] },
     { icon: Database, label: "Data", items: ["PostgreSQL", "MySQL"] },
     // { icon: Network, label: "Systèmes & Réseaux", items: ["Sockets TCP/UDP", "C++", "Arduino", "Multithreading"] },
 ];
@@ -138,7 +145,7 @@ const PROJECTS = [
         period: "Projet de groupe",
         tags: ["React.js", "ASPNet"],
         link: null,
-        gallery: [],
+        gallery: [emit1, emit2, emit3, emit4, emit5, emit6, emit7],
         caseStudy: {
             presentation:
                 "Un système de gestion d'emploi du temps universitaire pour trois rôles : étudiant, professeur et administrateur. J'ai pris en charge l'intégralité du frontend.",
