@@ -322,7 +322,7 @@ function Hero() {
                     cahiers des charges serrés en produits complets, du backend jusqu'à l'écran.
                 </p>
                 <div className="fade-in hero-cta" style={{ animationDelay: "1.3s" }}>
-                    <a href="/image/CV_Tantely_Mbolatiana-Final.pdf" download className="btn-primary">
+                    <a href="/image/CV_Tantely_Mbolatiana_Final.pdf" download className="btn-primary">
                         Télécharger mon CV <Download size={16} />
                     </a>
                 </div>
