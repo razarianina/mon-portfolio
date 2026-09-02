@@ -118,7 +118,7 @@ const PROJECTS = [
         n: "03",
         title: "Mise en Relation",
         period: "Plateforme",
-        tags: ["ReactJs", "NodeJs",  "PostgreSQL", "Socket.io"],
+        tags: ["ReactJs", "NodeJs", "PostgreSQL", "Socket.io"],
         link: null,
         gallery: [],
         caseStudy: {
@@ -161,7 +161,7 @@ const PROJECTS = [
                 "Le frontend React consomme l'API REST exposée par le backend ASP.NET. Chaque rôle a ses propres routes et composants, avec une charte graphique construite autour du bleu marine #1a3a5c.",
         },
     },
-    
+
     // {
     //     n: "06",
     //     title: "Feux de Carrefour",
@@ -322,7 +322,7 @@ function Hero() {
                     cahiers des charges serrés en produits complets, du backend jusqu'à l'écran.
                 </p>
                 <div className="fade-in hero-cta" style={{ animationDelay: "1.3s" }}>
-                    <a href="/CV-Mbolatiana.pdf" download className="btn-primary">
+                    <a href="/image/CV_Tantely_Mbolatiana-Final.pdf" download className="btn-primary">
                         Télécharger mon CV <Download size={16} />
                     </a>
                 </div>
@@ -570,7 +570,7 @@ function Contact() {
                         className="btn-ghost"> <MessageCircle size={17} style={{ marginRight: 8 }} /> WhatsApp</a>
                 </div>
             </Reveal>
-            
+
         </section>
     );
 }
